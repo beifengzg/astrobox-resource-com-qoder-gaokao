@@ -6,12 +6,12 @@
     "description": "**高考 / 中考 / 单招倒计时，整块表只做一件事：抬腕就知道还剩几天。**\n\n## 怎么用\n- 第一次打开先选目标：中考、高考（支持高一 / 高二）、单招，因为考虑到各地中考、单招时间不一致，所以这个需要自定义。\n- 首页中间的大数字是剩余天数，下面那颗胶囊按一下就是今天打卡，右边小圆是「今天休息」。\n- 左滑进第二页：外圈是高考已经走完的百分比，一圈小球是这个月每一天打卡 / 休息 / 漏掉。\n- 上滑进设置页：换目标、换主题色、把不想看的节日提醒关掉。\n- 撞上 100 天、30 天、最后一周这些节点，或者元旦、春节、端午、中秋、高考当天，开屏会先有小惊喜哦～\n\n## 制作原因\n因为很多应用都是给手环做的，手表方面比较缺失，即便个别的也看起来也是像是强行移植，S3的资源也比较少，同时，倒计时虽然有不少，但是大多是比较通用的，而这款则专注于备考，添加了打卡机制。\n\n## 其他\n- S3，S4可以使用，其他机型暂时不支持，如果想要的可以联系我，来配合我测试（因为我没有设备）。\n- 之后可能会加入考研，四六级等等。\n- 祝大家备考顺利！",
     "preview": [
       "media/1000070362.png",
-      "media/1000070364.png",
       "media/1000070366.png",
+      "media/1000070364.png",
       "media/1000070363.png",
       "media/1000070365.png"
     ],
-    "icon": "media/1000070368.png",
+    "icon": "media/1000070393.png",
     "cover": "media/1000070359.png",
     "author": [
       {
@@ -23,14 +23,14 @@
   "links": [],
   "downloads": {
     "xmws3": {
-      "version": "1.0.3",
-      "file_name": "downloads/com.qoder.gaokao.release.1.0.3.rpk",
-      "versionCode": 103
+      "version": "1.0.6",
+      "file_name": "downloads/com.qoder.gaokao.release.1.0.6.rpk",
+      "versionCode": 106
     },
     "xmws4": {
-      "version": "1.0.3",
-      "file_name": "downloads/com.qoder.gaokao.release.1.0.3.rpk",
-      "versionCode": 103
+      "version": "1.0.6",
+      "file_name": "downloads/com.qoder.gaokao.release.1.0.6.rpk",
+      "versionCode": 106
     }
   },
   "ext": {}
